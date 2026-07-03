@@ -1,0 +1,812 @@
+[
+  {
+    "image": "image_15.jpg",
+    "prediction": "AI-Generated",
+    "confidence": 0.6652527451515198,
+    "raw_predictions": [
+      {
+        "label": "artificial",
+        "score": 0.6652527451515198
+      },
+      {
+        "label": "human",
+        "score": 0.334747314453125
+      }
+    ]
+  },
+  {
+    "image": "0010_ai.jpg",
+    "prediction": "AI-Generated",
+    "confidence": 0.5969861149787903,
+    "raw_predictions": [
+      {
+        "label": "artificial",
+        "score": 0.5969861149787903
+      },
+      {
+        "label": "human",
+        "score": 0.4030138850212097
+      }
+    ]
+  },
+  {
+    "image": "0002_AI.jpg",
+    "prediction": "AI-Generated",
+    "confidence": 0.6041755080223083,
+    "raw_predictions": [
+      {
+        "label": "artificial",
+        "score": 0.6041755080223083
+      },
+      {
+        "label": "human",
+        "score": 0.39582446217536926
+      }
+    ]
+  },
+  {
+    "image": "image_14.jpg",
+    "prediction": "AI-Generated",
+    "confidence": 0.6967411041259766,
+    "raw_predictions": [
+      {
+        "label": "artificial",
+        "score": 0.6967411041259766
+      },
+      {
+        "label": "human",
+        "score": 0.3032589554786682
+      }
+    ]
+  },
+  {
+    "image": "image_16.jpg",
+    "prediction": "AI-Generated",
+    "confidence": 0.7153911590576172,
+    "raw_predictions": [
+      {
+        "label": "artificial",
+        "score": 0.7153911590576172
+      },
+      {
+        "label": "human",
+        "score": 0.2846088707447052
+      }
+    ]
+  },
+  {
+    "image": "image_17.jpg",
+    "prediction": "AI-Generated",
+    "confidence": 0.6790271401405334,
+    "raw_predictions": [
+      {
+        "label": "artificial",
+        "score": 0.6790271401405334
+      },
+      {
+        "label": "human",
+        "score": 0.32097288966178894
+      }
+    ]
+  },
+  {
+    "image": "007_ai.jpg",
+    "prediction": "Real",
+    "confidence": 0.5137531757354736,
+    "raw_predictions": [
+      {
+        "label": "human",
+        "score": 0.5137531757354736
+      },
+      {
+        "label": "artificial",
+        "score": 0.486246794462204
+      }
+    ]
+  },
+  {
+    "image": "image_13.jpg",
+    "prediction": "AI-Generated",
+    "confidence": 0.8592469692230225,
+    "raw_predictions": [
+      {
+        "label": "artificial",
+        "score": 0.8592469692230225
+      },
+      {
+        "label": "human",
+        "score": 0.14075303077697754
+      }
+    ]
+  },
+  {
+    "image": "005_ai.jpg",
+    "prediction": "Real",
+    "confidence": 0.8486012816429138,
+    "raw_predictions": [
+      {
+        "label": "human",
+        "score": 0.8486012816429138
+      },
+      {
+        "label": "artificial",
+        "score": 0.151398703455925
+      }
+    ]
+  },
+  {
+    "image": "image_12.jpg",
+    "prediction": "AI-Generated",
+    "confidence": 0.7023929953575134,
+    "raw_predictions": [
+      {
+        "label": "artificial",
+        "score": 0.7023929953575134
+      },
+      {
+        "label": "human",
+        "score": 0.2976070046424866
+      }
+    ]
+  },
+  {
+    "image": "image_10.jpg",
+    "prediction": "AI-Generated",
+    "confidence": 0.979440450668335,
+    "raw_predictions": [
+      {
+        "label": "artificial",
+        "score": 0.979440450668335
+      },
+      {
+        "label": "human",
+        "score": 0.020559562370181084
+      }
+    ]
+  },
+  {
+    "image": "0004_real.jpg",
+    "prediction": "Real",
+    "confidence": 0.8754663467407227,
+    "raw_predictions": [
+      {
+        "label": "human",
+        "score": 0.8754663467407227
+      },
+      {
+        "label": "artificial",
+        "score": 0.12453372776508331
+      }
+    ]
+  },
+  {
+    "image": "image_11.jpg",
+    "prediction": "AI-Generated",
+    "confidence": 0.7632222771644592,
+    "raw_predictions": [
+      {
+        "label": "artificial",
+        "score": 0.7632222771644592
+      },
+      {
+        "label": "human",
+        "score": 0.23677770793437958
+      }
+    ]
+  },
+  {
+    "image": "ai_generated_05.jpg",
+    "prediction": "Real",
+    "confidence": 0.7470462322235107,
+    "raw_predictions": [
+      {
+        "label": "human",
+        "score": 0.7470462322235107
+      },
+      {
+        "label": "artificial",
+        "score": 0.25295376777648926
+      }
+    ]
+  },
+  {
+    "image": "ai_generated_10.jpg",
+    "prediction": "AI-Generated",
+    "confidence": 0.9137039184570312,
+    "raw_predictions": [
+      {
+        "label": "artificial",
+        "score": 0.9137039184570312
+      },
+      {
+        "label": "human",
+        "score": 0.08629610389471054
+      }
+    ]
+  },
+  {
+    "image": "ai_generated_04.jpg",
+    "prediction": "Real",
+    "confidence": 0.8691423535346985,
+    "raw_predictions": [
+      {
+        "label": "human",
+        "score": 0.8691423535346985
+      },
+      {
+        "label": "artificial",
+        "score": 0.1308577060699463
+      }
+    ]
+  },
+  {
+    "image": "0002_real.jpg",
+    "prediction": "AI-Generated",
+    "confidence": 0.7568657398223877,
+    "raw_predictions": [
+      {
+        "label": "artificial",
+        "score": 0.7568657398223877
+      },
+      {
+        "label": "human",
+        "score": 0.24313423037528992
+      }
+    ]
+  },
+  {
+    "image": "0003_real.jpg",
+    "prediction": "Real",
+    "confidence": 0.9279701709747314,
+    "raw_predictions": [
+      {
+        "label": "human",
+        "score": 0.9279701709747314
+      },
+      {
+        "label": "artificial",
+        "score": 0.07202979922294617
+      }
+    ]
+  },
+  {
+    "image": "image_8.jpg",
+    "prediction": "Real",
+    "confidence": 0.6104841828346252,
+    "raw_predictions": [
+      {
+        "label": "human",
+        "score": 0.6104841828346252
+      },
+      {
+        "label": "artificial",
+        "score": 0.38951587677001953
+      }
+    ]
+  },
+  {
+    "image": "ai_generated_06.jpg",
+    "prediction": "Real",
+    "confidence": 0.6528162360191345,
+    "raw_predictions": [
+      {
+        "label": "human",
+        "score": 0.6528162360191345
+      },
+      {
+        "label": "artificial",
+        "score": 0.3471837639808655
+      }
+    ]
+  },
+  {
+    "image": "image_8 (1).jpg",
+    "prediction": "Real",
+    "confidence": 0.6104841828346252,
+    "raw_predictions": [
+      {
+        "label": "human",
+        "score": 0.6104841828346252
+      },
+      {
+        "label": "artificial",
+        "score": 0.38951587677001953
+      }
+    ]
+  },
+  {
+    "image": "ai_generated_07.jpg",
+    "prediction": "AI-Generated",
+    "confidence": 0.6297966241836548,
+    "raw_predictions": [
+      {
+        "label": "artificial",
+        "score": 0.6297966241836548
+      },
+      {
+        "label": "human",
+        "score": 0.37020331621170044
+      }
+    ]
+  },
+  {
+    "image": "image_9.jpg",
+    "prediction": "AI-Generated",
+    "confidence": 0.948401689529419,
+    "raw_predictions": [
+      {
+        "label": "artificial",
+        "score": 0.948401689529419
+      },
+      {
+        "label": "human",
+        "score": 0.051598306745290756
+      }
+    ]
+  },
+  {
+    "image": "ai_generated_03.jpg",
+    "prediction": "AI-Generated",
+    "confidence": 0.5752629637718201,
+    "raw_predictions": [
+      {
+        "label": "artificial",
+        "score": 0.5752629637718201
+      },
+      {
+        "label": "human",
+        "score": 0.42473703622817993
+      }
+    ]
+  },
+  {
+    "image": "005_real.jpg",
+    "prediction": "Real",
+    "confidence": 0.6856212019920349,
+    "raw_predictions": [
+      {
+        "label": "human",
+        "score": 0.6856212019920349
+      },
+      {
+        "label": "artificial",
+        "score": 0.31437885761260986
+      }
+    ]
+  },
+  {
+    "image": "ai_generated_02.jpg",
+    "prediction": "Real",
+    "confidence": 0.8094740509986877,
+    "raw_predictions": [
+      {
+        "label": "human",
+        "score": 0.8094740509986877
+      },
+      {
+        "label": "artificial",
+        "score": 0.19052593410015106
+      }
+    ]
+  },
+  {
+    "image": "0001.jpg",
+    "prediction": "Real",
+    "confidence": 0.9737347364425659,
+    "raw_predictions": [
+      {
+        "label": "human",
+        "score": 0.9737347364425659
+      },
+      {
+        "label": "artificial",
+        "score": 0.026265237480401993
+      }
+    ]
+  },
+  {
+    "image": "ai_generated_01.jpg",
+    "prediction": "Real",
+    "confidence": 0.8520386219024658,
+    "raw_predictions": [
+      {
+        "label": "human",
+        "score": 0.8520386219024658
+      },
+      {
+        "label": "artificial",
+        "score": 0.14796142280101776
+      }
+    ]
+  },
+  {
+    "image": "image_2.jpg",
+    "prediction": "Real",
+    "confidence": 0.8756086230278015,
+    "raw_predictions": [
+      {
+        "label": "human",
+        "score": 0.8756086230278015
+      },
+      {
+        "label": "artificial",
+        "score": 0.12439140677452087
+      }
+    ]
+  },
+  {
+    "image": "0006_real.jpg",
+    "prediction": "AI-Generated",
+    "confidence": 0.5096033811569214,
+    "raw_predictions": [
+      {
+        "label": "artificial",
+        "score": 0.5096033811569214
+      },
+      {
+        "label": "human",
+        "score": 0.49039655923843384
+      }
+    ]
+  },
+  {
+    "image": "0007_real.jpg",
+    "prediction": "Real",
+    "confidence": 0.9571660161018372,
+    "raw_predictions": [
+      {
+        "label": "human",
+        "score": 0.9571660161018372
+      },
+      {
+        "label": "artificial",
+        "score": 0.04283398389816284
+      }
+    ]
+  },
+  {
+    "image": "006_ai.jpg",
+    "prediction": "Real",
+    "confidence": 0.6585301160812378,
+    "raw_predictions": [
+      {
+        "label": "human",
+        "score": 0.6585301160812378
+      },
+      {
+        "label": "artificial",
+        "score": 0.3414698839187622
+      }
+    ]
+  },
+  {
+    "image": "ai-generated-8720322_1280.jpg",
+    "prediction": "Real",
+    "confidence": 0.5606755018234253,
+    "raw_predictions": [
+      {
+        "label": "human",
+        "score": 0.5606755018234253
+      },
+      {
+        "label": "artificial",
+        "score": 0.4393244981765747
+      }
+    ]
+  },
+  {
+    "image": "image_3.jpg",
+    "prediction": "Real",
+    "confidence": 0.6962023973464966,
+    "raw_predictions": [
+      {
+        "label": "human",
+        "score": 0.6962023973464966
+      },
+      {
+        "label": "artificial",
+        "score": 0.3037976324558258
+      }
+    ]
+  },
+  {
+    "image": "image_1.jpg",
+    "prediction": "Real",
+    "confidence": 0.8934056162834167,
+    "raw_predictions": [
+      {
+        "label": "human",
+        "score": 0.8934056162834167
+      },
+      {
+        "label": "artificial",
+        "score": 0.10659435391426086
+      }
+    ]
+  },
+  {
+    "image": "0003_ai.jpg",
+    "prediction": "Real",
+    "confidence": 0.9302476644515991,
+    "raw_predictions": [
+      {
+        "label": "human",
+        "score": 0.9302476644515991
+      },
+      {
+        "label": "artificial",
+        "score": 0.0697522908449173
+      }
+    ]
+  },
+  {
+    "image": "image_4.jpg",
+    "prediction": "AI-Generated",
+    "confidence": 0.6229258179664612,
+    "raw_predictions": [
+      {
+        "label": "artificial",
+        "score": 0.6229258179664612
+      },
+      {
+        "label": "human",
+        "score": 0.3770742416381836
+      }
+    ]
+  },
+  {
+    "image": "image_5.jpg",
+    "prediction": "AI-Generated",
+    "confidence": 0.5677759647369385,
+    "raw_predictions": [
+      {
+        "label": "artificial",
+        "score": 0.5677759647369385
+      },
+      {
+        "label": "human",
+        "score": 0.43222400546073914
+      }
+    ]
+  },
+  {
+    "image": "004_ai.jpg",
+    "prediction": "AI-Generated",
+    "confidence": 0.5080984830856323,
+    "raw_predictions": [
+      {
+        "label": "artificial",
+        "score": 0.5080984830856323
+      },
+      {
+        "label": "human",
+        "score": 0.49190154671669006
+      }
+    ]
+  },
+  {
+    "image": "image_7.jpg",
+    "prediction": "Real",
+    "confidence": 0.7229615449905396,
+    "raw_predictions": [
+      {
+        "label": "human",
+        "score": 0.7229615449905396
+      },
+      {
+        "label": "artificial",
+        "score": 0.27703845500946045
+      }
+    ]
+  },
+  {
+    "image": "ai_generated_09.jpg",
+    "prediction": "Real",
+    "confidence": 0.8312802910804749,
+    "raw_predictions": [
+      {
+        "label": "human",
+        "score": 0.8312802910804749
+      },
+      {
+        "label": "artificial",
+        "score": 0.16871973872184753
+      }
+    ]
+  },
+  {
+    "image": "008_ai.jpg",
+    "prediction": "Real",
+    "confidence": 0.9398341178894043,
+    "raw_predictions": [
+      {
+        "label": "human",
+        "score": 0.9398341178894043
+      },
+      {
+        "label": "artificial",
+        "score": 0.06016581505537033
+      }
+    ]
+  },
+  {
+    "image": "ai-generated-8741427_1280.jpg",
+    "prediction": "Real",
+    "confidence": 0.7535790801048279,
+    "raw_predictions": [
+      {
+        "label": "human",
+        "score": 0.7535790801048279
+      },
+      {
+        "label": "artificial",
+        "score": 0.2464209347963333
+      }
+    ]
+  },
+  {
+    "image": "ai_generated_08.jpg",
+    "prediction": "Real",
+    "confidence": 0.9065269827842712,
+    "raw_predictions": [
+      {
+        "label": "human",
+        "score": 0.9065269827842712
+      },
+      {
+        "label": "artificial",
+        "score": 0.09347303211688995
+      }
+    ]
+  },
+  {
+    "image": "image_6.jpg",
+    "prediction": "Real",
+    "confidence": 0.905524730682373,
+    "raw_predictions": [
+      {
+        "label": "human",
+        "score": 0.905524730682373
+      },
+      {
+        "label": "artificial",
+        "score": 0.09447525441646576
+      }
+    ]
+  },
+  {
+    "image": "image_20.jpg",
+    "prediction": "AI-Generated",
+    "confidence": 0.9202539324760437,
+    "raw_predictions": [
+      {
+        "label": "artificial",
+        "score": 0.9202539324760437
+      },
+      {
+        "label": "human",
+        "score": 0.07974603027105331
+      }
+    ]
+  },
+  {
+    "image": "0001_real.jpg",
+    "prediction": "Real",
+    "confidence": 0.5408106446266174,
+    "raw_predictions": [
+      {
+        "label": "human",
+        "score": 0.5408106446266174
+      },
+      {
+        "label": "artificial",
+        "score": 0.45918935537338257
+      }
+    ]
+  },
+  {
+    "image": "image_19.jpg",
+    "prediction": "AI-Generated",
+    "confidence": 0.7460668683052063,
+    "raw_predictions": [
+      {
+        "label": "artificial",
+        "score": 0.7460668683052063
+      },
+      {
+        "label": "human",
+        "score": 0.2539331316947937
+      }
+    ]
+  },
+  {
+    "image": "image_18.jpg",
+    "prediction": "Real",
+    "confidence": 0.5098636150360107,
+    "raw_predictions": [
+      {
+        "label": "human",
+        "score": 0.5098636150360107
+      },
+      {
+        "label": "artificial",
+        "score": 0.49013638496398926
+      }
+    ]
+  },
+  {
+    "image": "ai-generated-8118606_1280.png",
+    "prediction": "Real",
+    "confidence": 0.8886238932609558,
+    "raw_predictions": [
+      {
+        "label": "human",
+        "score": 0.8886238932609558
+      },
+      {
+        "label": "artificial",
+        "score": 0.11137613654136658
+      }
+    ]
+  },
+  {
+    "image": "e237009b-d6d3-40de-bbc5-453969292fe7.jpeg",
+    "prediction": "Real",
+    "confidence": 0.9468584060668945,
+    "raw_predictions": [
+      {
+        "label": "human",
+        "score": 0.9468584060668945
+      },
+      {
+        "label": "artificial",
+        "score": 0.05314160883426666
+      }
+    ]
+  },
+  {
+    "image": "01b8631a-5520-47f3-aa21-9f8a2260f5dc.jpeg",
+    "prediction": "Real",
+    "confidence": 0.9763405919075012,
+    "raw_predictions": [
+      {
+        "label": "human",
+        "score": 0.9763405919075012
+      },
+      {
+        "label": "artificial",
+        "score": 0.02365940436720848
+      }
+    ]
+  },
+  {
+    "image": "aeda5fb3-98b4-4766-985c-b8b60041f8b4.jpeg",
+    "prediction": "Real",
+    "confidence": 0.9538357853889465,
+    "raw_predictions": [
+      {
+        "label": "human",
+        "score": 0.9538357853889465
+      },
+      {
+        "label": "artificial",
+        "score": 0.04616425558924675
+      }
+    ]
+  },
+  {
+    "image": "11d17465-65f3-4374-b953-d613361e1942.jpeg",
+    "prediction": "Real",
+    "confidence": 0.9702979326248169,
+    "raw_predictions": [
+      {
+        "label": "human",
+        "score": 0.9702979326248169
+      },
+      {
+        "label": "artificial",
+        "score": 0.0297020822763443
+      }
+    ]
+  }
+]

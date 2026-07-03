@@ -1,0 +1,154 @@
+{
+  "timestamp": "2025-11-26T21:05:50.320603",
+  "folder_scanned": "test_images/ai_generated",
+  "total_images": 16,
+  "ai_generated": 9,
+  "human_made": 7,
+  "errors": 0,
+  "results": [
+    {
+      "image_path": "test_images/ai_generated/woman-9187755_1280.jpg",
+      "filename": "woman-9187755_1280.jpg",
+      "is_ai_generated": true,
+      "prediction": "AI-Generated",
+      "ai_score": 100.0,
+      "human_score": 0.0,
+      "confidence": 100.0
+    },
+    {
+      "image_path": "test_images/ai_generated/man-8068201_1280.jpg",
+      "filename": "man-8068201_1280.jpg",
+      "is_ai_generated": true,
+      "prediction": "AI-Generated",
+      "ai_score": 100.0,
+      "human_score": 0.0,
+      "confidence": 100.0
+    },
+    {
+      "image_path": "test_images/ai_generated/ai_generated_05.jpg",
+      "filename": "ai_generated_05.jpg",
+      "is_ai_generated": true,
+      "prediction": "AI-Generated",
+      "ai_score": 99.95,
+      "human_score": 0.05,
+      "confidence": 99.95
+    },
+    {
+      "image_path": "test_images/ai_generated/ai_generated_04.jpg",
+      "filename": "ai_generated_04.jpg",
+      "is_ai_generated": false,
+      "prediction": "Human-Made",
+      "ai_score": 7.06,
+      "human_score": 92.94,
+      "confidence": 92.94
+    },
+    {
+      "image_path": "test_images/ai_generated/ai_generated_03.jpg",
+      "filename": "ai_generated_03.jpg",
+      "is_ai_generated": false,
+      "prediction": "Human-Made",
+      "ai_score": 2.7,
+      "human_score": 97.3,
+      "confidence": 97.3
+    },
+    {
+      "image_path": "test_images/ai_generated/ai_generated_02.jpg",
+      "filename": "ai_generated_02.jpg",
+      "is_ai_generated": false,
+      "prediction": "Human-Made",
+      "ai_score": 0.11,
+      "human_score": 99.89,
+      "confidence": 99.89
+    },
+    {
+      "image_path": "test_images/ai_generated/ai_generated_01.jpg",
+      "filename": "ai_generated_01.jpg",
+      "is_ai_generated": true,
+      "prediction": "AI-Generated",
+      "ai_score": 99.02,
+      "human_score": 0.98,
+      "confidence": 99.02
+    },
+    {
+      "image_path": "test_images/ai_generated/ai-generated-8720322_1280.jpg",
+      "filename": "ai-generated-8720322_1280.jpg",
+      "is_ai_generated": true,
+      "prediction": "AI-Generated",
+      "ai_score": 100.0,
+      "human_score": 0.0,
+      "confidence": 100.0
+    },
+    {
+      "image_path": "test_images/ai_generated/ai-generated-8741427_1280.jpg",
+      "filename": "ai-generated-8741427_1280.jpg",
+      "is_ai_generated": true,
+      "prediction": "AI-Generated",
+      "ai_score": 99.99,
+      "human_score": 0.01,
+      "confidence": 99.99
+    },
+    {
+      "image_path": "test_images/ai_generated/ai_sample_5.jpg",
+      "filename": "ai_sample_5.jpg",
+      "is_ai_generated": false,
+      "prediction": "Human-Made",
+      "ai_score": 0.08,
+      "human_score": 99.92,
+      "confidence": 99.92
+    },
+    {
+      "image_path": "test_images/ai_generated/ai_sample_4.jpg",
+      "filename": "ai_sample_4.jpg",
+      "is_ai_generated": false,
+      "prediction": "Human-Made",
+      "ai_score": 0.02,
+      "human_score": 99.98,
+      "confidence": 99.98
+    },
+    {
+      "image_path": "test_images/ai_generated/ai_sample_1.jpg",
+      "filename": "ai_sample_1.jpg",
+      "is_ai_generated": false,
+      "prediction": "Human-Made",
+      "ai_score": 0.36,
+      "human_score": 99.64,
+      "confidence": 99.64
+    },
+    {
+      "image_path": "test_images/ai_generated/ai_sample_3.jpg",
+      "filename": "ai_sample_3.jpg",
+      "is_ai_generated": true,
+      "prediction": "AI-Generated",
+      "ai_score": 99.7,
+      "human_score": 0.3,
+      "confidence": 99.7
+    },
+    {
+      "image_path": "test_images/ai_generated/ai_sample_2.jpg",
+      "filename": "ai_sample_2.jpg",
+      "is_ai_generated": true,
+      "prediction": "AI-Generated",
+      "ai_score": 98.05,
+      "human_score": 1.95,
+      "confidence": 98.05
+    },
+    {
+      "image_path": "test_images/ai_generated/ai-generated-8118606_1280.png",
+      "filename": "ai-generated-8118606_1280.png",
+      "is_ai_generated": true,
+      "prediction": "AI-Generated",
+      "ai_score": 100.0,
+      "human_score": 0.0,
+      "confidence": 100.0
+    },
+    {
+      "image_path": "test_images/ai_generated/animal-8439292_1280.png",
+      "filename": "animal-8439292_1280.png",
+      "is_ai_generated": false,
+      "prediction": "Human-Made",
+      "ai_score": 0.11,
+      "human_score": 99.89,
+      "confidence": 99.89
+    }
+  ]
+}

@@ -1,0 +1,560 @@
+[
+  {
+    "image": "image_15.jpg",
+    "prediction": "Real",
+    "confidence": 0.8742058277130127,
+    "probabilities": {
+      "real": 0.8742058277130127,
+      "ai_generated": 0.1257941722869873
+    }
+  },
+  {
+    "image": "00010_real.jpg",
+    "prediction": "Real",
+    "confidence": 0.6469758152961731,
+    "probabilities": {
+      "real": 0.6469758152961731,
+      "ai_generated": 0.3530241549015045
+    }
+  },
+  {
+    "image": "0010_ai.jpg",
+    "prediction": "Real",
+    "confidence": 0.9234229922294617,
+    "probabilities": {
+      "real": 0.9234229922294617,
+      "ai_generated": 0.07657697051763535
+    }
+  },
+  {
+    "image": "0002_AI.jpg",
+    "prediction": "Real",
+    "confidence": 0.9745469689369202,
+    "probabilities": {
+      "real": 0.9745469689369202,
+      "ai_generated": 0.025453055277466774
+    }
+  },
+  {
+    "image": "image_14.jpg",
+    "prediction": "Real",
+    "confidence": 0.7028124928474426,
+    "probabilities": {
+      "real": 0.7028124928474426,
+      "ai_generated": 0.2971875071525574
+    }
+  },
+  {
+    "image": "image_16.jpg",
+    "prediction": "Real",
+    "confidence": 0.9770334362983704,
+    "probabilities": {
+      "real": 0.9770334362983704,
+      "ai_generated": 0.022966526448726654
+    }
+  },
+  {
+    "image": "0012_real.jpg",
+    "prediction": "AI-Generated",
+    "confidence": 0.9481110572814941,
+    "probabilities": {
+      "real": 0.05188887566328049,
+      "ai_generated": 0.9481110572814941
+    }
+  },
+  {
+    "image": "0013_real.jpg",
+    "prediction": "AI-Generated",
+    "confidence": 0.8192709684371948,
+    "probabilities": {
+      "real": 0.1807290017604828,
+      "ai_generated": 0.8192709684371948
+    }
+  },
+  {
+    "image": "image_17.jpg",
+    "prediction": "Real",
+    "confidence": 0.9681335687637329,
+    "probabilities": {
+      "real": 0.9681335687637329,
+      "ai_generated": 0.03186650201678276
+    }
+  },
+  {
+    "image": "008_real.jpg",
+    "prediction": "Real",
+    "confidence": 0.9625192880630493,
+    "probabilities": {
+      "real": 0.9625192880630493,
+      "ai_generated": 0.03748071566224098
+    }
+  },
+  {
+    "image": "009_real.jpg",
+    "prediction": "Real",
+    "confidence": 0.9862551689147949,
+    "probabilities": {
+      "real": 0.9862551689147949,
+      "ai_generated": 0.013744853436946869
+    }
+  },
+  {
+    "image": "007_ai.jpg",
+    "prediction": "Real",
+    "confidence": 0.7323029041290283,
+    "probabilities": {
+      "real": 0.7323029041290283,
+      "ai_generated": 0.2676970958709717
+    }
+  },
+  {
+    "image": "image_13.jpg",
+    "prediction": "Real",
+    "confidence": 0.8566714525222778,
+    "probabilities": {
+      "real": 0.8566714525222778,
+      "ai_generated": 0.14332860708236694
+    }
+  },
+  {
+    "image": "005_ai.jpg",
+    "prediction": "Real",
+    "confidence": 0.9556351900100708,
+    "probabilities": {
+      "real": 0.9556351900100708,
+      "ai_generated": 0.044364724308252335
+    }
+  },
+  {
+    "image": "image_12.jpg",
+    "prediction": "Real",
+    "confidence": 0.5933324694633484,
+    "probabilities": {
+      "real": 0.5933324694633484,
+      "ai_generated": 0.4066675007343292
+    }
+  },
+  {
+    "image": "image_10.jpg",
+    "prediction": "Real",
+    "confidence": 0.9531838893890381,
+    "probabilities": {
+      "real": 0.9531838893890381,
+      "ai_generated": 0.04681609943509102
+    }
+  },
+  {
+    "image": "0004_real.jpg",
+    "prediction": "AI-Generated",
+    "confidence": 0.695638120174408,
+    "probabilities": {
+      "real": 0.30436187982559204,
+      "ai_generated": 0.695638120174408
+    }
+  },
+  {
+    "image": "image_11.jpg",
+    "prediction": "Real",
+    "confidence": 0.5847719311714172,
+    "probabilities": {
+      "real": 0.5847719311714172,
+      "ai_generated": 0.41522812843322754
+    }
+  },
+  {
+    "image": "ai_generated_05.jpg",
+    "prediction": "Real",
+    "confidence": 0.5504720211029053,
+    "probabilities": {
+      "real": 0.5504720211029053,
+      "ai_generated": 0.4495279788970947
+    }
+  },
+  {
+    "image": "ai_generated_10.jpg",
+    "prediction": "AI-Generated",
+    "confidence": 0.9498404264450073,
+    "probabilities": {
+      "real": 0.05015956982970238,
+      "ai_generated": 0.9498404264450073
+    }
+  },
+  {
+    "image": "ai_generated_04.jpg",
+    "prediction": "AI-Generated",
+    "confidence": 0.8087337017059326,
+    "probabilities": {
+      "real": 0.19126632809638977,
+      "ai_generated": 0.8087337017059326
+    }
+  },
+  {
+    "image": "0002_real.jpg",
+    "prediction": "Real",
+    "confidence": 0.8873788714408875,
+    "probabilities": {
+      "real": 0.8873788714408875,
+      "ai_generated": 0.11262115091085434
+    }
+  },
+  {
+    "image": "0003_real.jpg",
+    "prediction": "AI-Generated",
+    "confidence": 0.6136336922645569,
+    "probabilities": {
+      "real": 0.3863662779331207,
+      "ai_generated": 0.6136336922645569
+    }
+  },
+  {
+    "image": "image_8.jpg",
+    "prediction": "Real",
+    "confidence": 0.9372243881225586,
+    "probabilities": {
+      "real": 0.9372243881225586,
+      "ai_generated": 0.06277564913034439
+    }
+  },
+  {
+    "image": "ai_generated_06.jpg",
+    "prediction": "AI-Generated",
+    "confidence": 0.9433929920196533,
+    "probabilities": {
+      "real": 0.05660705268383026,
+      "ai_generated": 0.9433929920196533
+    }
+  },
+  {
+    "image": "image_8 (1).jpg",
+    "prediction": "Real",
+    "confidence": 0.9372243881225586,
+    "probabilities": {
+      "real": 0.9372243881225586,
+      "ai_generated": 0.06277564913034439
+    }
+  },
+  {
+    "image": "ai_generated_07.jpg",
+    "prediction": "AI-Generated",
+    "confidence": 0.5914196968078613,
+    "probabilities": {
+      "real": 0.40858036279678345,
+      "ai_generated": 0.5914196968078613
+    }
+  },
+  {
+    "image": "image_9.jpg",
+    "prediction": "Real",
+    "confidence": 0.9356089234352112,
+    "probabilities": {
+      "real": 0.9356089234352112,
+      "ai_generated": 0.06439105421304703
+    }
+  },
+  {
+    "image": "ai_generated_03.jpg",
+    "prediction": "AI-Generated",
+    "confidence": 0.930638313293457,
+    "probabilities": {
+      "real": 0.06936167180538177,
+      "ai_generated": 0.930638313293457
+    }
+  },
+  {
+    "image": "005_real.jpg",
+    "prediction": "Real",
+    "confidence": 0.9246739745140076,
+    "probabilities": {
+      "real": 0.9246739745140076,
+      "ai_generated": 0.07532601058483124
+    }
+  },
+  {
+    "image": "ai_generated_02.jpg",
+    "prediction": "AI-Generated",
+    "confidence": 0.5449278950691223,
+    "probabilities": {
+      "real": 0.4550721347332001,
+      "ai_generated": 0.5449278950691223
+    }
+  },
+  {
+    "image": "0001.jpg",
+    "prediction": "Real",
+    "confidence": 0.9803144931793213,
+    "probabilities": {
+      "real": 0.9803144931793213,
+      "ai_generated": 0.019685538485646248
+    }
+  },
+  {
+    "image": "0015_real.jpg",
+    "prediction": "Real",
+    "confidence": 0.6451690793037415,
+    "probabilities": {
+      "real": 0.6451690793037415,
+      "ai_generated": 0.35483089089393616
+    }
+  },
+  {
+    "image": "0014_real.jpg",
+    "prediction": "Real",
+    "confidence": 0.956969141960144,
+    "probabilities": {
+      "real": 0.956969141960144,
+      "ai_generated": 0.04303082823753357
+    }
+  },
+  {
+    "image": "ai_generated_01.jpg",
+    "prediction": "AI-Generated",
+    "confidence": 0.8199502825737,
+    "probabilities": {
+      "real": 0.18004973232746124,
+      "ai_generated": 0.8199502825737
+    }
+  },
+  {
+    "image": "image_2.jpg",
+    "prediction": "Real",
+    "confidence": 0.9727643132209778,
+    "probabilities": {
+      "real": 0.9727643132209778,
+      "ai_generated": 0.02723568305373192
+    }
+  },
+  {
+    "image": "0006_real.jpg",
+    "prediction": "Real",
+    "confidence": 0.7291029691696167,
+    "probabilities": {
+      "real": 0.7291029691696167,
+      "ai_generated": 0.2708970606327057
+    }
+  },
+  {
+    "image": "0007_real.jpg",
+    "prediction": "AI-Generated",
+    "confidence": 0.6256424784660339,
+    "probabilities": {
+      "real": 0.37435755133628845,
+      "ai_generated": 0.6256424784660339
+    }
+  },
+  {
+    "image": "006_ai.jpg",
+    "prediction": "Real",
+    "confidence": 0.97391277551651,
+    "probabilities": {
+      "real": 0.97391277551651,
+      "ai_generated": 0.0260872021317482
+    }
+  },
+  {
+    "image": "ai-generated-8720322_1280.jpg",
+    "prediction": "Real",
+    "confidence": 0.8373895287513733,
+    "probabilities": {
+      "real": 0.8373895287513733,
+      "ai_generated": 0.16261053085327148
+    }
+  },
+  {
+    "image": "image_3.jpg",
+    "prediction": "Real",
+    "confidence": 0.9377148747444153,
+    "probabilities": {
+      "real": 0.9377148747444153,
+      "ai_generated": 0.062285166233778
+    }
+  },
+  {
+    "image": "image_1.jpg",
+    "prediction": "Real",
+    "confidence": 0.9653923511505127,
+    "probabilities": {
+      "real": 0.9653923511505127,
+      "ai_generated": 0.0346076637506485
+    }
+  },
+  {
+    "image": "0003_ai.jpg",
+    "prediction": "Real",
+    "confidence": 0.9594722390174866,
+    "probabilities": {
+      "real": 0.9594722390174866,
+      "ai_generated": 0.04052773863077164
+    }
+  },
+  {
+    "image": "image_4.jpg",
+    "prediction": "Real",
+    "confidence": 0.5237877368927002,
+    "probabilities": {
+      "real": 0.5237877368927002,
+      "ai_generated": 0.4762122631072998
+    }
+  },
+  {
+    "image": "0011_real.jpg",
+    "prediction": "Real",
+    "confidence": 0.983953058719635,
+    "probabilities": {
+      "real": 0.983953058719635,
+      "ai_generated": 0.016047010198235512
+    }
+  },
+  {
+    "image": "image_5.jpg",
+    "prediction": "Real",
+    "confidence": 0.7938093543052673,
+    "probabilities": {
+      "real": 0.7938093543052673,
+      "ai_generated": 0.20619066059589386
+    }
+  },
+  {
+    "image": "004_ai.jpg",
+    "prediction": "Real",
+    "confidence": 0.9684802889823914,
+    "probabilities": {
+      "real": 0.9684802889823914,
+      "ai_generated": 0.03151969984173775
+    }
+  },
+  {
+    "image": "image_7.jpg",
+    "prediction": "Real",
+    "confidence": 0.9631311893463135,
+    "probabilities": {
+      "real": 0.9631311893463135,
+      "ai_generated": 0.03686881065368652
+    }
+  },
+  {
+    "image": "ai_generated_09.jpg",
+    "prediction": "AI-Generated",
+    "confidence": 0.7774028778076172,
+    "probabilities": {
+      "real": 0.22259707748889923,
+      "ai_generated": 0.7774028778076172
+    }
+  },
+  {
+    "image": "008_ai.jpg",
+    "prediction": "AI-Generated",
+    "confidence": 0.8552148938179016,
+    "probabilities": {
+      "real": 0.1447850614786148,
+      "ai_generated": 0.8552148938179016
+    }
+  },
+  {
+    "image": "ai-generated-8741427_1280.jpg",
+    "prediction": "Real",
+    "confidence": 0.9749676585197449,
+    "probabilities": {
+      "real": 0.9749676585197449,
+      "ai_generated": 0.025032348930835724
+    }
+  },
+  {
+    "image": "ai_generated_08.jpg",
+    "prediction": "AI-Generated",
+    "confidence": 0.663338840007782,
+    "probabilities": {
+      "real": 0.336661159992218,
+      "ai_generated": 0.663338840007782
+    }
+  },
+  {
+    "image": "image_6.jpg",
+    "prediction": "Real",
+    "confidence": 0.9643766283988953,
+    "probabilities": {
+      "real": 0.9643766283988953,
+      "ai_generated": 0.03562341630458832
+    }
+  },
+  {
+    "image": "image_20.jpg",
+    "prediction": "Real",
+    "confidence": 0.946191668510437,
+    "probabilities": {
+      "real": 0.946191668510437,
+      "ai_generated": 0.05380838364362717
+    }
+  },
+  {
+    "image": "0001_real.jpg",
+    "prediction": "AI-Generated",
+    "confidence": 0.6811983585357666,
+    "probabilities": {
+      "real": 0.3188016712665558,
+      "ai_generated": 0.6811983585357666
+    }
+  },
+  {
+    "image": "image_19.jpg",
+    "prediction": "Real",
+    "confidence": 0.9591134786605835,
+    "probabilities": {
+      "real": 0.9591134786605835,
+      "ai_generated": 0.0408865362405777
+    }
+  },
+  {
+    "image": "image_18.jpg",
+    "prediction": "Real",
+    "confidence": 0.9708845019340515,
+    "probabilities": {
+      "real": 0.9708845019340515,
+      "ai_generated": 0.029115457087755203
+    }
+  },
+  {
+    "image": "ai-generated-8118606_1280.png",
+    "prediction": "AI-Generated",
+    "confidence": 0.9551351070404053,
+    "probabilities": {
+      "real": 0.044864896684885025,
+      "ai_generated": 0.9551351070404053
+    }
+  },
+  {
+    "image": "0014_ai.jpeg",
+    "prediction": "Real",
+    "confidence": 0.9708252549171448,
+    "probabilities": {
+      "real": 0.9708252549171448,
+      "ai_generated": 0.02917475253343582
+    }
+  },
+  {
+    "image": "0013_ai.jpeg",
+    "prediction": "Real",
+    "confidence": 0.928466260433197,
+    "probabilities": {
+      "real": 0.928466260433197,
+      "ai_generated": 0.07153373956680298
+    }
+  },
+  {
+    "image": "0012_ai.jpeg",
+    "prediction": "Real",
+    "confidence": 0.9015793204307556,
+    "probabilities": {
+      "real": 0.9015793204307556,
+      "ai_generated": 0.09842068701982498
+    }
+  },
+  {
+    "image": "00011_ai.jpeg",
+    "prediction": "AI-Generated",
+    "confidence": 0.8674216866493225,
+    "probabilities": {
+      "real": 0.13257834315299988,
+      "ai_generated": 0.8674216866493225
+    }
+  }
+]

@@ -1,0 +1,55 @@
+{
+  "timestamp": "2025-11-26T21:05:50.833317",
+  "folder_scanned": "test_images/human_made",
+  "total_images": 5,
+  "ai_generated": 3,
+  "human_made": 2,
+  "errors": 0,
+  "results": [
+    {
+      "image_path": "test_images/human_made/human_sample_3.jpg",
+      "filename": "human_sample_3.jpg",
+      "is_ai_generated": false,
+      "prediction": "Human-Made",
+      "ai_score": 0.11,
+      "human_score": 99.89,
+      "confidence": 99.89
+    },
+    {
+      "image_path": "test_images/human_made/human_sample_2.jpg",
+      "filename": "human_sample_2.jpg",
+      "is_ai_generated": true,
+      "prediction": "AI-Generated",
+      "ai_score": 62.55,
+      "human_score": 37.45,
+      "confidence": 62.55
+    },
+    {
+      "image_path": "test_images/human_made/human_sample_1.jpg",
+      "filename": "human_sample_1.jpg",
+      "is_ai_generated": false,
+      "prediction": "Human-Made",
+      "ai_score": 0.34,
+      "human_score": 99.66,
+      "confidence": 99.66
+    },
+    {
+      "image_path": "test_images/human_made/human_sample_5.jpg",
+      "filename": "human_sample_5.jpg",
+      "is_ai_generated": true,
+      "prediction": "AI-Generated",
+      "ai_score": 90.78,
+      "human_score": 9.22,
+      "confidence": 90.78
+    },
+    {
+      "image_path": "test_images/human_made/human_sample_4.jpg",
+      "filename": "human_sample_4.jpg",
+      "is_ai_generated": true,
+      "prediction": "AI-Generated",
+      "ai_score": 99.84,
+      "human_score": 0.16,
+      "confidence": 99.84
+    }
+  ]
+}

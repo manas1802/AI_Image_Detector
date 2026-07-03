@@ -1,0 +1,560 @@
+[
+  {
+    "image": "image_15.jpg",
+    "prediction": "Real",
+    "confidence": 0.9997977614402771,
+    "scores": {
+      "ai": 0.0002022564731305465,
+      "human": 0.9997977614402771
+    }
+  },
+  {
+    "image": "00010_real.jpg",
+    "prediction": "Real",
+    "confidence": 0.9991787075996399,
+    "scores": {
+      "ai": 0.0008212965913116932,
+      "human": 0.9991787075996399
+    }
+  },
+  {
+    "image": "0010_ai.jpg",
+    "prediction": "AI-Generated",
+    "confidence": 0.9980273842811584,
+    "scores": {
+      "ai": 0.9980273842811584,
+      "human": 0.0019725540187209845
+    }
+  },
+  {
+    "image": "0002_AI.jpg",
+    "prediction": "AI-Generated",
+    "confidence": 0.9999994039535522,
+    "scores": {
+      "ai": 0.9999994039535522,
+      "human": 6.1990948552193e-07
+    }
+  },
+  {
+    "image": "image_14.jpg",
+    "prediction": "AI-Generated",
+    "confidence": 0.9999227523803711,
+    "scores": {
+      "ai": 0.9999227523803711,
+      "human": 7.725410250714049e-05
+    }
+  },
+  {
+    "image": "image_16.jpg",
+    "prediction": "AI-Generated",
+    "confidence": 0.9999785423278809,
+    "scores": {
+      "ai": 0.9999785423278809,
+      "human": 2.14666360989213e-05
+    }
+  },
+  {
+    "image": "0012_real.jpg",
+    "prediction": "Real",
+    "confidence": 0.9966651797294617,
+    "scores": {
+      "ai": 0.003334855427965522,
+      "human": 0.9966651797294617
+    }
+  },
+  {
+    "image": "0013_real.jpg",
+    "prediction": "Real",
+    "confidence": 0.9675690531730652,
+    "scores": {
+      "ai": 0.032430924475193024,
+      "human": 0.9675690531730652
+    }
+  },
+  {
+    "image": "image_17.jpg",
+    "prediction": "AI-Generated",
+    "confidence": 0.9984076619148254,
+    "scores": {
+      "ai": 0.9984076619148254,
+      "human": 0.0015923146856948733
+    }
+  },
+  {
+    "image": "008_real.jpg",
+    "prediction": "AI-Generated",
+    "confidence": 0.7544863820075989,
+    "scores": {
+      "ai": 0.7544863820075989,
+      "human": 0.24551361799240112
+    }
+  },
+  {
+    "image": "009_real.jpg",
+    "prediction": "AI-Generated",
+    "confidence": 0.9994428753852844,
+    "scores": {
+      "ai": 0.9994428753852844,
+      "human": 0.0005571456858888268
+    }
+  },
+  {
+    "image": "007_ai.jpg",
+    "prediction": "AI-Generated",
+    "confidence": 0.9998761415481567,
+    "scores": {
+      "ai": 0.9998761415481567,
+      "human": 0.00012389139737933874
+    }
+  },
+  {
+    "image": "image_13.jpg",
+    "prediction": "AI-Generated",
+    "confidence": 0.9996660947799683,
+    "scores": {
+      "ai": 0.9996660947799683,
+      "human": 0.0003338871174491942
+    }
+  },
+  {
+    "image": "005_ai.jpg",
+    "prediction": "AI-Generated",
+    "confidence": 0.9999978542327881,
+    "scores": {
+      "ai": 0.9999978542327881,
+      "human": 2.183158358093351e-06
+    }
+  },
+  {
+    "image": "image_12.jpg",
+    "prediction": "AI-Generated",
+    "confidence": 0.9985490441322327,
+    "scores": {
+      "ai": 0.9985490441322327,
+      "human": 0.0014509124448522925
+    }
+  },
+  {
+    "image": "image_10.jpg",
+    "prediction": "AI-Generated",
+    "confidence": 0.999527096748352,
+    "scores": {
+      "ai": 0.999527096748352,
+      "human": 0.0004729125357698649
+    }
+  },
+  {
+    "image": "0004_real.jpg",
+    "prediction": "Real",
+    "confidence": 0.9998369216918945,
+    "scores": {
+      "ai": 0.00016305108147207648,
+      "human": 0.9998369216918945
+    }
+  },
+  {
+    "image": "image_11.jpg",
+    "prediction": "AI-Generated",
+    "confidence": 0.9989355206489563,
+    "scores": {
+      "ai": 0.9989355206489563,
+      "human": 0.0010644462890923023
+    }
+  },
+  {
+    "image": "ai_generated_05.jpg",
+    "prediction": "AI-Generated",
+    "confidence": 0.9995170831680298,
+    "scores": {
+      "ai": 0.9995170831680298,
+      "human": 0.00048297885223291814
+    }
+  },
+  {
+    "image": "ai_generated_10.jpg",
+    "prediction": "AI-Generated",
+    "confidence": 0.9992293119430542,
+    "scores": {
+      "ai": 0.9992293119430542,
+      "human": 0.0007706356118433177
+    }
+  },
+  {
+    "image": "ai_generated_04.jpg",
+    "prediction": "Real",
+    "confidence": 0.9293656945228577,
+    "scores": {
+      "ai": 0.07063426822423935,
+      "human": 0.9293656945228577
+    }
+  },
+  {
+    "image": "0002_real.jpg",
+    "prediction": "AI-Generated",
+    "confidence": 0.999184787273407,
+    "scores": {
+      "ai": 0.999184787273407,
+      "human": 0.0008151829242706299
+    }
+  },
+  {
+    "image": "0003_real.jpg",
+    "prediction": "Real",
+    "confidence": 0.999968409538269,
+    "scores": {
+      "ai": 3.1609521101927385e-05,
+      "human": 0.999968409538269
+    }
+  },
+  {
+    "image": "image_8.jpg",
+    "prediction": "AI-Generated",
+    "confidence": 0.9990876913070679,
+    "scores": {
+      "ai": 0.9990876913070679,
+      "human": 0.0009122950141318142
+    }
+  },
+  {
+    "image": "ai_generated_06.jpg",
+    "prediction": "AI-Generated",
+    "confidence": 0.9984992742538452,
+    "scores": {
+      "ai": 0.9984992742538452,
+      "human": 0.0015006782487034798
+    }
+  },
+  {
+    "image": "image_8 (1).jpg",
+    "prediction": "AI-Generated",
+    "confidence": 0.9990876913070679,
+    "scores": {
+      "ai": 0.9990876913070679,
+      "human": 0.0009122950141318142
+    }
+  },
+  {
+    "image": "ai_generated_07.jpg",
+    "prediction": "Real",
+    "confidence": 0.9900291562080383,
+    "scores": {
+      "ai": 0.00997088011354208,
+      "human": 0.9900291562080383
+    }
+  },
+  {
+    "image": "image_9.jpg",
+    "prediction": "AI-Generated",
+    "confidence": 0.9997585415840149,
+    "scores": {
+      "ai": 0.9997585415840149,
+      "human": 0.00024148890224751085
+    }
+  },
+  {
+    "image": "ai_generated_03.jpg",
+    "prediction": "Real",
+    "confidence": 0.9729602336883545,
+    "scores": {
+      "ai": 0.027039844542741776,
+      "human": 0.9729602336883545
+    }
+  },
+  {
+    "image": "005_real.jpg",
+    "prediction": "Real",
+    "confidence": 0.9996168613433838,
+    "scores": {
+      "ai": 0.0003830619971267879,
+      "human": 0.9996168613433838
+    }
+  },
+  {
+    "image": "ai_generated_02.jpg",
+    "prediction": "Real",
+    "confidence": 0.9989374279975891,
+    "scores": {
+      "ai": 0.0010625862050801516,
+      "human": 0.9989374279975891
+    }
+  },
+  {
+    "image": "0001.jpg",
+    "prediction": "AI-Generated",
+    "confidence": 0.999239444732666,
+    "scores": {
+      "ai": 0.999239444732666,
+      "human": 0.0007605781429447234
+    }
+  },
+  {
+    "image": "0015_real.jpg",
+    "prediction": "Real",
+    "confidence": 0.9993947744369507,
+    "scores": {
+      "ai": 0.0006052383105270565,
+      "human": 0.9993947744369507
+    }
+  },
+  {
+    "image": "0014_real.jpg",
+    "prediction": "AI-Generated",
+    "confidence": 0.9971377849578857,
+    "scores": {
+      "ai": 0.9971377849578857,
+      "human": 0.002862181281670928
+    }
+  },
+  {
+    "image": "ai_generated_01.jpg",
+    "prediction": "AI-Generated",
+    "confidence": 0.990192174911499,
+    "scores": {
+      "ai": 0.990192174911499,
+      "human": 0.00980786606669426
+    }
+  },
+  {
+    "image": "image_2.jpg",
+    "prediction": "AI-Generated",
+    "confidence": 0.9994333386421204,
+    "scores": {
+      "ai": 0.9994333386421204,
+      "human": 0.0005666317301802337
+    }
+  },
+  {
+    "image": "0006_real.jpg",
+    "prediction": "Real",
+    "confidence": 0.9999457597732544,
+    "scores": {
+      "ai": 5.419170338427648e-05,
+      "human": 0.9999457597732544
+    }
+  },
+  {
+    "image": "0007_real.jpg",
+    "prediction": "Real",
+    "confidence": 0.9667636156082153,
+    "scores": {
+      "ai": 0.03323638066649437,
+      "human": 0.9667636156082153
+    }
+  },
+  {
+    "image": "006_ai.jpg",
+    "prediction": "AI-Generated",
+    "confidence": 0.9999991655349731,
+    "scores": {
+      "ai": 0.9999991655349731,
+      "human": 8.667475981383177e-07
+    }
+  },
+  {
+    "image": "ai-generated-8720322_1280.jpg",
+    "prediction": "AI-Generated",
+    "confidence": 0.9999885559082031,
+    "scores": {
+      "ai": 0.9999885559082031,
+      "human": 1.138859170168871e-05
+    }
+  },
+  {
+    "image": "image_3.jpg",
+    "prediction": "AI-Generated",
+    "confidence": 0.9980286955833435,
+    "scores": {
+      "ai": 0.9980286955833435,
+      "human": 0.0019712348002940416
+    }
+  },
+  {
+    "image": "image_1.jpg",
+    "prediction": "AI-Generated",
+    "confidence": 0.9999477863311768,
+    "scores": {
+      "ai": 0.9999477863311768,
+      "human": 5.216354111325927e-05
+    }
+  },
+  {
+    "image": "0003_ai.jpg",
+    "prediction": "AI-Generated",
+    "confidence": 0.9999959468841553,
+    "scores": {
+      "ai": 0.9999959468841553,
+      "human": 3.998201464128215e-06
+    }
+  },
+  {
+    "image": "image_4.jpg",
+    "prediction": "AI-Generated",
+    "confidence": 0.9999366998672485,
+    "scores": {
+      "ai": 0.9999366998672485,
+      "human": 6.327412847895175e-05
+    }
+  },
+  {
+    "image": "0011_real.jpg",
+    "prediction": "AI-Generated",
+    "confidence": 0.9996436834335327,
+    "scores": {
+      "ai": 0.9996436834335327,
+      "human": 0.0003562991041690111
+    }
+  },
+  {
+    "image": "image_5.jpg",
+    "prediction": "AI-Generated",
+    "confidence": 0.9998413324356079,
+    "scores": {
+      "ai": 0.9998413324356079,
+      "human": 0.00015859324776101857
+    }
+  },
+  {
+    "image": "004_ai.jpg",
+    "prediction": "AI-Generated",
+    "confidence": 0.9999973773956299,
+    "scores": {
+      "ai": 0.9999973773956299,
+      "human": 2.5682895739009837e-06
+    }
+  },
+  {
+    "image": "image_7.jpg",
+    "prediction": "Real",
+    "confidence": 0.7350199818611145,
+    "scores": {
+      "ai": 0.2649800479412079,
+      "human": 0.7350199818611145
+    }
+  },
+  {
+    "image": "ai_generated_09.jpg",
+    "prediction": "AI-Generated",
+    "confidence": 0.9980556964874268,
+    "scores": {
+      "ai": 0.9980556964874268,
+      "human": 0.0019443458877503872
+    }
+  },
+  {
+    "image": "008_ai.jpg",
+    "prediction": "AI-Generated",
+    "confidence": 0.9986996650695801,
+    "scores": {
+      "ai": 0.9986996650695801,
+      "human": 0.001300256815738976
+    }
+  },
+  {
+    "image": "ai-generated-8741427_1280.jpg",
+    "prediction": "AI-Generated",
+    "confidence": 0.999911904335022,
+    "scores": {
+      "ai": 0.999911904335022,
+      "human": 8.803771925158799e-05
+    }
+  },
+  {
+    "image": "ai_generated_08.jpg",
+    "prediction": "Real",
+    "confidence": 0.9908182621002197,
+    "scores": {
+      "ai": 0.009181773290038109,
+      "human": 0.9908182621002197
+    }
+  },
+  {
+    "image": "image_6.jpg",
+    "prediction": "Real",
+    "confidence": 0.9980693459510803,
+    "scores": {
+      "ai": 0.001930629019625485,
+      "human": 0.9980693459510803
+    }
+  },
+  {
+    "image": "image_20.jpg",
+    "prediction": "AI-Generated",
+    "confidence": 0.9999791383743286,
+    "scores": {
+      "ai": 0.9999791383743286,
+      "human": 2.0878700524917804e-05
+    }
+  },
+  {
+    "image": "0001_real.jpg",
+    "prediction": "Real",
+    "confidence": 0.9998420476913452,
+    "scores": {
+      "ai": 0.00015791540499776602,
+      "human": 0.9998420476913452
+    }
+  },
+  {
+    "image": "image_19.jpg",
+    "prediction": "AI-Generated",
+    "confidence": 0.9989821314811707,
+    "scores": {
+      "ai": 0.9989821314811707,
+      "human": 0.001017793663777411
+    }
+  },
+  {
+    "image": "image_18.jpg",
+    "prediction": "Real",
+    "confidence": 0.9963721036911011,
+    "scores": {
+      "ai": 0.003627917729318142,
+      "human": 0.9963721036911011
+    }
+  },
+  {
+    "image": "ai-generated-8118606_1280.png",
+    "prediction": "AI-Generated",
+    "confidence": 0.9999706745147705,
+    "scores": {
+      "ai": 0.9999706745147705,
+      "human": 2.9350585464271717e-05
+    }
+  },
+  {
+    "image": "0014_ai.jpeg",
+    "prediction": "AI-Generated",
+    "confidence": 0.9999374151229858,
+    "scores": {
+      "ai": 0.9999374151229858,
+      "human": 6.258062057895586e-05
+    }
+  },
+  {
+    "image": "0013_ai.jpeg",
+    "prediction": "AI-Generated",
+    "confidence": 0.9999549388885498,
+    "scores": {
+      "ai": 0.9999549388885498,
+      "human": 4.511582665145397e-05
+    }
+  },
+  {
+    "image": "0012_ai.jpeg",
+    "prediction": "AI-Generated",
+    "confidence": 0.9998373985290527,
+    "scores": {
+      "ai": 0.9998373985290527,
+      "human": 0.00016255246009677649
+    }
+  },
+  {
+    "image": "00011_ai.jpeg",
+    "prediction": "AI-Generated",
+    "confidence": 0.9987539052963257,
+    "scores": {
+      "ai": 0.9987539052963257,
+      "human": 0.001246063387952745
+    }
+  }
+]
